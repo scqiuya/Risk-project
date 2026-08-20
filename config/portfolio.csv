@@ -1,0 +1,9 @@
+ticker,asset_class,weight
+SPY,U.S. equity,0.25
+QQQ,Technology equity,0.15
+IEF,Treasury ETF,0.15
+TLT,Treasury ETF,0.10
+LQD,Investment-grade credit,0.10
+GLD,Gold,0.10
+USO,Oil,0.05
+UUP,U.S. dollar,0.10

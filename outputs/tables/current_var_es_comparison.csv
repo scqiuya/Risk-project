@@ -1,0 +1,9 @@
+Model,Confidence,VaR ($),ES ($),ES/VaR Ratio
+Historical Simulation,95%,8300.4,12840.42,1.547
+Normal Parametric,95%,8620.38,10949.55,1.27
+EWMA Parametric,95%,6678.01,8513.73,1.275
+Monte Carlo,95%,8620.89,10983.13,1.274
+Historical Simulation,99%,12584.1,22509.38,1.789
+Normal Parametric,99%,12419.07,14307.93,1.152
+EWMA Parametric,99%,9671.93,11160.63,1.154
+Monte Carlo,99%,12277.99,14363.02,1.17
