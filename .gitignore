@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
