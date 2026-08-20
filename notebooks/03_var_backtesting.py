@@ -38,7 +38,7 @@ CHARTS_DIR.mkdir(parents=True, exist_ok=True)
 # 2. Backtesting settings
 # ============================================================
 
-PORTFOLIO_VALUE = 1_000_000
+PORTFOLIO_VALUE = 10_000_000
 WINDOW = 500
 CONFIDENCE = 0.99
 ALPHA = 1 - CONFIDENCE

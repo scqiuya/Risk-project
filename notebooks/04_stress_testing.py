@@ -42,7 +42,7 @@ CHARTS_DIR.mkdir(parents=True, exist_ok=True)
 # ============================================================
 
 # Keep this consistent with Days 2 and 3.
-portfolio_value = 1_000_000
+portfolio_value = 10_000_000
 
 # Used later for current volatility-risk decomposition.
 risk_window = 500

@@ -52,7 +52,7 @@ CHARTS_DIR.mkdir(parents=True, exist_ok=True)
 # 2. model settings
 # ============================================================
 
-portfolio_value = 1_000_000
+portfolio_value = 10_000_000
 window = 500
 lambda_ewma = 0.94
 confidence_levels = [0.95, 0.99]

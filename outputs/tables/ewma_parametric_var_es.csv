@@ -1,3 +1,3 @@
 Model,Confidence,VaR ($),ES ($),Daily Mean (%),EWMA Daily Volatility (%),Lambda,Covariance Date
-EWMA Parametric,95%,6678.01,8513.73,0.0548,0.4393,0.94,2026-08-17
-EWMA Parametric,99%,9671.93,11160.63,0.0548,0.4393,0.94,2026-08-17
+EWMA Parametric,95%,66780.06,85137.34,0.0548,0.4393,0.94,2026-08-17
+EWMA Parametric,99%,96719.29,111606.28,0.0548,0.4393,0.94,2026-08-17
