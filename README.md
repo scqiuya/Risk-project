@@ -83,23 +83,6 @@ All VaR and ES estimates are reported as positive dollar loss amounts.
 
 ![Expected Shortfall model comparison](outputs/charts/es_model_comparison.png)
 
-Detailed numerical results are available in:
-
-- `outputs/tables/current_var_es_comparison.csv`
-- `outputs/tables/historical_var_es.csv`
-- `outputs/tables/normal_parametric_var_es.csv`
-- `outputs/tables/ewma_parametric_var_es.csv`
-
-## Current VaR and Expected Shortfall Results
-
-VaR estimates the portfolio loss threshold at a selected confidence level. Expected Shortfall estimates the average loss conditional on losses exceeding VaR.
-
-All VaR and ES estimates are reported as positive dollar loss amounts.
-
-![VaR model comparison](outputs/charts/var_model_comparison.png)
-
-![Expected Shortfall model comparison](outputs/charts/es_model_comparison.png)
-
 ![Monte Carlo P&L distribution](outputs/charts/monte_carlo_pnl_distribution.png)
 
 Detailed results are available in:
