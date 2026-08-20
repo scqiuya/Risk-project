@@ -193,3 +193,17 @@ To launch the dashboard locally:
 
 ```bash
 streamlit run app/dashboard.py
+
+## Interactive Dashboard
+
+Explore the portfolio risk results through the interactive Streamlit dashboard:
+
+[Open the Portfolio Market Risk Dashboard](https://risk-project-lvhjwbt9hwsxyykf9sjpsb.streamlit.app/)
+
+The dashboard includes:
+
+- Portfolio performance and exposures
+- VaR and Expected Shortfall comparisons
+- Monte Carlo simulation results
+- Rolling VaR backtesting and exception diagnostics
+- Historical and hypothetical stress-testing results
