@@ -165,7 +165,6 @@ Detailed stress-testing results are available in:
 
 3. **Diversification changes across stress regimes.** Assets that provide diversification during normal periods may become more correlated during market stress, increasing portfolio losses.
 
-> The model-specific numerical findings should be updated using the final results in `backtesting_results.csv`, `model_ranking.csv`, and `stress_scenario_table.csv`.
 
 ## Model Limitations
 
