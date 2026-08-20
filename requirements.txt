@@ -1,5 +1,8 @@
+streamlit
 pandas
 numpy
+scipy
 yfinance
 matplotlib
 seaborn
+plotly
